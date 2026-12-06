@@ -1,0 +1,437 @@
+{
+  "k": 3,
+  "rows": [
+    {
+      "chunking": "markdown",
+      "retriever": "bm25",
+      "generator": "extractive",
+      "prompt": "-",
+      "metrics": {
+        "hit@1": 0.9736842105263158,
+        "hit@k": 1.0,
+        "mrr": 0.9824561403508772,
+        "evidence@k": 1.0,
+        "evidence_n": 38,
+        "hit@k[lookup]": 1.0,
+        "hit@k[paraphrase]": 1.0,
+        "answer_acc[lookup]": 0.8928571428571429,
+        "answer_acc[paraphrase]": 0.5,
+        "answer_acc": 0.7894736842105263,
+        "citation_valid": 1.0,
+        "citation_correct": 0.9696969696969697,
+        "refusal_acc": 0.8,
+        "false_refusal": 0.13157894736842105,
+        "ms_per_query": 0.1488023255813954,
+        "failures": [
+          {
+            "id": "rv3",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "ph4",
+            "stage": "answer",
+            "answer": "A structural hazard happens when two instructions need the same hardware resource in the same cycle, for example a single memory port shared by instruction fetch and data access. [pipeline_hazards.md#"
+          },
+          {
+            "id": "sa1",
+            "stage": "answer",
+            "answer": "A systolic array is a grid of simple processing elements that pass data to their neighbors every clock cycle. [systolic_arrays.md#0] Because each operand is fetched from memory once and then reused by"
+          },
+          {
+            "id": "sa4",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "cm2",
+            "stage": "answer",
+            "answer": "Capacity misses happen because the working set is larger than the cache. [cache_memory.md#1] Conflict misses happen when too many blocks map to the same set even though the cache has free space elsewh"
+          },
+          {
+            "id": "ci5",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "sc4",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "pid3",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "na2",
+            "stage": "refusal",
+            "answer": "The M extension adds integer multiplication and division. [riscv_notes.md#3]"
+          }
+        ]
+      }
+    },
+    {
+      "chunking": "markdown",
+      "retriever": "lsa",
+      "generator": "extractive",
+      "prompt": "-",
+      "metrics": {
+        "hit@1": 0.9473684210526315,
+        "hit@k": 0.9736842105263158,
+        "mrr": 0.9605263157894737,
+        "evidence@k": 0.9736842105263158,
+        "evidence_n": 38,
+        "hit@k[lookup]": 0.9642857142857143,
+        "hit@k[paraphrase]": 1.0,
+        "answer_acc[lookup]": 0.8928571428571429,
+        "answer_acc[paraphrase]": 0.5,
+        "answer_acc": 0.7894736842105263,
+        "citation_valid": 1.0,
+        "citation_correct": 0.9696969696969697,
+        "refusal_acc": 0.8,
+        "false_refusal": 0.13157894736842105,
+        "ms_per_query": 0.15059011627906987,
+        "failures": [
+          {
+            "id": "rv3",
+            "stage": "retrieval",
+            "got": [
+              "cortex_m_interrupts.md#3",
+              "cortex_m_interrupts.md#0",
+              "stm32_clocks_peripherals.md#5"
+            ]
+          },
+          {
+            "id": "rv3",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "ph4",
+            "stage": "answer",
+            "answer": "A structural hazard happens when two instructions need the same hardware resource in the same cycle, for example a single memory port shared by instruction fetch and data access. [pipeline_hazards.md#"
+          },
+          {
+            "id": "sa1",
+            "stage": "answer",
+            "answer": "A systolic array is a grid of simple processing elements that pass data to their neighbors every clock cycle. [systolic_arrays.md#0] Because each operand is fetched from memory once and then reused by"
+          },
+          {
+            "id": "sa4",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "cm2",
+            "stage": "answer",
+            "answer": "Capacity misses happen because the working set is larger than the cache. [cache_memory.md#1] Conflict misses happen when too many blocks map to the same set even though the cache has free space elsewh"
+          },
+          {
+            "id": "ci5",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "sc4",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "pid3",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "na2",
+            "stage": "refusal",
+            "answer": "The M extension adds integer multiplication and division. [riscv_notes.md#3]"
+          }
+        ]
+      }
+    },
+    {
+      "chunking": "markdown",
+      "retriever": "hybrid-lsa",
+      "generator": "extractive",
+      "prompt": "-",
+      "metrics": {
+        "hit@1": 0.9473684210526315,
+        "hit@k": 1.0,
+        "mrr": 0.969298245614035,
+        "evidence@k": 1.0,
+        "evidence_n": 38,
+        "hit@k[lookup]": 1.0,
+        "hit@k[paraphrase]": 1.0,
+        "answer_acc[lookup]": 0.8928571428571429,
+        "answer_acc[paraphrase]": 0.5,
+        "answer_acc": 0.7894736842105263,
+        "citation_valid": 1.0,
+        "citation_correct": 0.9696969696969697,
+        "refusal_acc": 0.8,
+        "false_refusal": 0.13157894736842105,
+        "ms_per_query": 0.18580716279069764,
+        "failures": [
+          {
+            "id": "rv3",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "ph4",
+            "stage": "answer",
+            "answer": "A structural hazard happens when two instructions need the same hardware resource in the same cycle, for example a single memory port shared by instruction fetch and data access. [pipeline_hazards.md#"
+          },
+          {
+            "id": "sa1",
+            "stage": "answer",
+            "answer": "A systolic array is a grid of simple processing elements that pass data to their neighbors every clock cycle. [systolic_arrays.md#0] Because each operand is fetched from memory once and then reused by"
+          },
+          {
+            "id": "sa4",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "cm2",
+            "stage": "answer",
+            "answer": "Capacity misses happen because the working set is larger than the cache. [cache_memory.md#1] Conflict misses happen when too many blocks map to the same set even though the cache has free space elsewh"
+          },
+          {
+            "id": "ci5",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "sc4",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "pid3",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "na2",
+            "stage": "refusal",
+            "answer": "The M extension adds integer multiplication and division. [riscv_notes.md#3]"
+          }
+        ]
+      }
+    },
+    {
+      "chunking": "fixed",
+      "retriever": "bm25",
+      "generator": "extractive",
+      "prompt": "-",
+      "metrics": {
+        "hit@1": 0.9736842105263158,
+        "hit@k": 1.0,
+        "mrr": 0.9824561403508772,
+        "evidence@k": 0.9736842105263158,
+        "evidence_n": 38,
+        "hit@k[lookup]": 1.0,
+        "hit@k[paraphrase]": 1.0,
+        "answer_acc[lookup]": 0.8928571428571429,
+        "answer_acc[paraphrase]": 0.6,
+        "answer_acc": 0.8157894736842105,
+        "citation_valid": 1.0,
+        "citation_correct": 1.0,
+        "refusal_acc": 0.8,
+        "false_refusal": 0.10526315789473684,
+        "ms_per_query": 0.1869602790697675,
+        "failures": [
+          {
+            "id": "rv3",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "ph4",
+            "stage": "answer",
+            "answer": "Compilers reduce these stalls by scheduling an independent instruction between the load and its first use. ## Structural hazards A structural hazard happens when two instructions need the same hardwar"
+          },
+          {
+            "id": "sa1",
+            "stage": "answer",
+            "answer": "# Systolic arrays ## Structure A systolic array is a grid of simple processing elements that pass data to their neighbors every clock cycle. [systolic_arrays.md#0] Because each operand is fetched from"
+          },
+          {
+            "id": "sa4",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "cm2",
+            "stage": "answer",
+            "answer": "Higher associativity reduces conflict misses but needs more tag comparators and a replacement policy such as least recently used (LRU). ## The three Cs of misses Compulsory misses happen on the first "
+          },
+          {
+            "id": "ci5",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "pid3",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "na2",
+            "stage": "refusal",
+            "answer": "The source and destination register fields sit in the same bit positions in every format, which keeps the decoder simple. ## M extension: multiply and divide The M extension adds integer multiplicatio"
+          }
+        ]
+      }
+    },
+    {
+      "chunking": "fixed",
+      "retriever": "lsa",
+      "generator": "extractive",
+      "prompt": "-",
+      "metrics": {
+        "hit@1": 0.9736842105263158,
+        "hit@k": 0.9736842105263158,
+        "mrr": 0.9736842105263158,
+        "evidence@k": 0.9736842105263158,
+        "evidence_n": 38,
+        "hit@k[lookup]": 0.9642857142857143,
+        "hit@k[paraphrase]": 1.0,
+        "answer_acc[lookup]": 0.8928571428571429,
+        "answer_acc[paraphrase]": 0.6,
+        "answer_acc": 0.8157894736842105,
+        "citation_valid": 1.0,
+        "citation_correct": 0.9705882352941176,
+        "refusal_acc": 0.8,
+        "false_refusal": 0.10526315789473684,
+        "ms_per_query": 0.19767151162790675,
+        "failures": [
+          {
+            "id": "rv3",
+            "stage": "retrieval",
+            "got": [
+              "cortex_m_interrupts.md#2",
+              "stm32_clocks_peripherals.md#3",
+              "cortex_m_interrupts.md#0"
+            ]
+          },
+          {
+            "id": "rv3",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "ph4",
+            "stage": "answer",
+            "answer": "Compilers reduce these stalls by scheduling an independent instruction between the load and its first use. ## Structural hazards A structural hazard happens when two instructions need the same hardwar"
+          },
+          {
+            "id": "sa1",
+            "stage": "answer",
+            "answer": "# Systolic arrays ## Structure A systolic array is a grid of simple processing elements that pass data to their neighbors every clock cycle. [systolic_arrays.md#0] Because each operand is fetched from"
+          },
+          {
+            "id": "sa4",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "cm2",
+            "stage": "answer",
+            "answer": "## The three Cs of misses Compulsory misses happen on the first access to a block. [cache_memory.md#1] Higher associativity reduces conflict misses but needs more tag comparators and a replacement pol"
+          },
+          {
+            "id": "ci5",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "pid3",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "na2",
+            "stage": "refusal",
+            "answer": "The source and destination register fields sit in the same bit positions in every format, which keeps the decoder simple. ## M extension: multiply and divide The M extension adds integer multiplicatio"
+          }
+        ]
+      }
+    },
+    {
+      "chunking": "fixed",
+      "retriever": "hybrid-lsa",
+      "generator": "extractive",
+      "prompt": "-",
+      "metrics": {
+        "hit@1": 0.9736842105263158,
+        "hit@k": 0.9736842105263158,
+        "mrr": 0.9736842105263158,
+        "evidence@k": 0.9736842105263158,
+        "evidence_n": 38,
+        "hit@k[lookup]": 0.9642857142857143,
+        "hit@k[paraphrase]": 1.0,
+        "answer_acc[lookup]": 0.8928571428571429,
+        "answer_acc[paraphrase]": 0.6,
+        "answer_acc": 0.8157894736842105,
+        "citation_valid": 1.0,
+        "citation_correct": 1.0,
+        "refusal_acc": 0.8,
+        "false_refusal": 0.10526315789473684,
+        "ms_per_query": 0.23264730232558178,
+        "failures": [
+          {
+            "id": "rv3",
+            "stage": "retrieval",
+            "got": [
+              "cortex_m_interrupts.md#2",
+              "cortex_m_interrupts.md#0",
+              "stm32_clocks_peripherals.md#3"
+            ]
+          },
+          {
+            "id": "rv3",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "ph4",
+            "stage": "answer",
+            "answer": "Compilers reduce these stalls by scheduling an independent instruction between the load and its first use. ## Structural hazards A structural hazard happens when two instructions need the same hardwar"
+          },
+          {
+            "id": "sa1",
+            "stage": "answer",
+            "answer": "# Systolic arrays ## Structure A systolic array is a grid of simple processing elements that pass data to their neighbors every clock cycle. [systolic_arrays.md#0] Because each operand is fetched from"
+          },
+          {
+            "id": "sa4",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "cm2",
+            "stage": "answer",
+            "answer": "Higher associativity reduces conflict misses but needs more tag comparators and a replacement policy such as least recently used (LRU). ## The three Cs of misses Compulsory misses happen on the first "
+          },
+          {
+            "id": "ci5",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "pid3",
+            "stage": "answer",
+            "answer": "I don't know based on the provided notes."
+          },
+          {
+            "id": "na2",
+            "stage": "refusal",
+            "answer": "The source and destination register fields sit in the same bit positions in every format, which keeps the decoder simple. ## M extension: multiply and divide The M extension adds integer multiplicatio"
+          }
+        ]
+      }
+    }
+  ]
+}

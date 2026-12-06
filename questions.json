@@ -1,0 +1,55 @@
+[
+  {"id": "rv1", "question": "What does the MULH instruction write?", "source": "riscv_notes.md", "keywords": ["upper", "32"], "type": "lookup"},
+  {"id": "rv2", "question": "What happens when you divide by zero in RISC-V?", "source": "riscv_notes.md", "keywords": ["all ones"], "type": "lookup"},
+  {"id": "rv3", "question": "Which register always reads as zero?", "source": "riscv_notes.md", "keywords": ["x0"], "type": "lookup"},
+  {"id": "rv4", "question": "If my program needs an exception when the denominator is 0, what must the software do?", "source": "riscv_notes.md", "keywords": ["divisor"], "type": "paraphrase"},
+
+  {"id": "ph1", "question": "Why can't forwarding fully fix a load-use hazard?", "source": "pipeline_hazards.md", "keywords": ["memory stage"], "type": "lookup"},
+  {"id": "ph2", "question": "How many cycles does the pipeline stall for a load-use hazard?", "source": "pipeline_hazards.md", "keywords": ["one cycle"], "type": "lookup"},
+  {"id": "ph3", "question": "What does a branch target buffer store?", "source": "pipeline_hazards.md", "keywords": ["target address"], "type": "lookup"},
+  {"id": "ph4", "question": "How can two resources fighting over one memory port be avoided?", "source": "pipeline_hazards.md", "keywords": ["separate instruction and data caches"], "type": "paraphrase"},
+
+  {"id": "sa1", "question": "What does each processing element in a systolic array contain?", "source": "systolic_arrays.md", "keywords": ["multiply-accumulate"], "type": "lookup"},
+  {"id": "sa2", "question": "When does adding more processing elements stop helping?", "source": "systolic_arrays.md", "keywords": ["memory-bound"], "type": "lookup"},
+  {"id": "sa3", "question": "What size was the array in the first TPU?", "source": "systolic_arrays.md", "keywords": ["256"], "type": "lookup"},
+  {"id": "sa4", "question": "In which scheme do the weights stay put inside each cell while inputs flow by?", "source": "systolic_arrays.md", "keywords": ["weight-stationary"], "type": "paraphrase"},
+
+  {"id": "cm1", "question": "What is the formula for average memory access time?", "source": "cache_memory.md", "keywords": ["miss rate", "miss penalty"], "type": "lookup"},
+  {"id": "cm2", "question": "What are the three Cs of cache misses?", "source": "cache_memory.md", "keywords": ["compulsory", "capacity", "conflict"], "type": "lookup"},
+  {"id": "cm3", "question": "When does a write-back cache write data to memory?", "source": "cache_memory.md", "keywords": ["evicted"], "type": "lookup"},
+  {"id": "cm4", "question": "Why would lots of blocks collide even though the storage still has empty space?", "source": "cache_memory.md", "keywords": ["conflict"], "type": "paraphrase"},
+
+  {"id": "ci1", "question": "Which registers does a Cortex-M push on exception entry?", "source": "cortex_m_interrupts.md", "keywords": ["r0", "xpsr"], "type": "lookup"},
+  {"id": "ci2", "question": "Does a lower priority number mean higher or lower priority on the NVIC?", "source": "cortex_m_interrupts.md", "keywords": ["higher priority"], "type": "lookup"},
+  {"id": "ci3", "question": "What is tail-chaining?", "source": "cortex_m_interrupts.md", "keywords": ["without unstacking"], "type": "lookup"},
+  {"id": "ci4", "question": "Which status bit tells me an integer was divided by zero on a Cortex-M4?", "source": "cortex_m_interrupts.md", "keywords": ["divbyzero"], "type": "lookup"},
+  {"id": "ci5", "question": "How does a handler know which stack pointer was active before the exception?", "source": "cortex_m_interrupts.md", "keywords": ["bit 2"], "type": "paraphrase"},
+
+  {"id": "sc1", "question": "What PLL settings give 168 MHz from an 8 MHz crystal on the STM32F405?", "source": "stm32_clocks_peripherals.md", "keywords": ["336"], "type": "lookup"},
+  {"id": "sc2", "question": "How many flash wait states are needed at 168 MHz?", "source": "stm32_clocks_peripherals.md", "keywords": ["5 wait states"], "type": "lookup"},
+  {"id": "sc3", "question": "What BRR value gives 115200 baud with an 84 MHz APB2 clock?", "source": "stm32_clocks_peripherals.md", "keywords": ["0x2d9"], "type": "lookup"},
+  {"id": "sc4", "question": "Why do my writes to a peripheral register have no effect right after reset?", "source": "stm32_clocks_peripherals.md", "keywords": ["clock"], "type": "paraphrase"},
+  {"id": "sc5", "question": "What frequency does TIM2 run at when APB1 is 42 MHz?", "source": "stm32_clocks_peripherals.md", "keywords": ["84 mhz"], "type": "lookup"},
+
+  {"id": "cc1", "question": "What should CMAKE_SYSTEM_NAME be set to for a bare-metal target?", "source": "cmake_cross_compiling.md", "keywords": ["generic"], "type": "lookup"},
+  {"id": "cc2", "question": "Why set CMAKE_TRY_COMPILE_TARGET_TYPE to STATIC_LIBRARY?", "source": "cmake_cross_compiling.md", "keywords": ["linker script"], "type": "lookup"},
+  {"id": "cc3", "question": "How can every developer and the CI server share identical build settings?", "source": "cmake_cross_compiling.md", "keywords": ["presets"], "type": "paraphrase"},
+
+  {"id": "ls1", "question": "What does the reset handler do before calling main?", "source": "linker_scripts_startup.md", "keywords": [".data", ".bss"], "type": "lookup"},
+  {"id": "ls2", "question": "In a Keil scatter file, how is the vector table placed first?", "source": "linker_scripts_startup.md", "keywords": ["+first"], "type": "lookup"},
+  {"id": "ls3", "question": "Why is the interrupt table marked so the garbage collector keeps it?", "source": "linker_scripts_startup.md", "keywords": ["keep"], "type": "paraphrase"},
+
+  {"id": "pid1", "question": "What is integral windup?", "source": "pid_control.md", "keywords": ["saturat"], "type": "lookup"},
+  {"id": "pid2", "question": "Why is the derivative term usually filtered?", "source": "pid_control.md", "keywords": ["noise"], "type": "lookup"},
+  {"id": "pid3", "question": "How do I stop the output spiking when I step the target value?", "source": "pid_control.md", "keywords": ["measurement"], "type": "paraphrase"},
+
+  {"id": "g51", "question": "Which gem5 CPU model is out-of-order?", "source": "gem5_simulation.md", "keywords": ["o3cpu"], "type": "lookup"},
+  {"id": "g52", "question": "Where does gem5 write its statistics?", "source": "gem5_simulation.md", "keywords": ["stats.txt"], "type": "lookup"},
+  {"id": "g53", "question": "Which mode runs a single program without booting a kernel?", "source": "gem5_simulation.md", "keywords": ["syscall emulation"], "type": "paraphrase"},
+
+  {"id": "na1", "question": "What is the boiling point of ethanol?", "source": null, "keywords": [], "type": "unanswerable"},
+  {"id": "na2", "question": "How many floating-point registers does the RISC-V D extension add?", "source": null, "keywords": [], "type": "unanswerable"},
+  {"id": "na3", "question": "What is the maximum clock speed of the STM32H7 series?", "source": null, "keywords": [], "type": "unanswerable"},
+  {"id": "na4", "question": "Who won the 2018 FIFA World Cup?", "source": null, "keywords": [], "type": "unanswerable"},
+  {"id": "na5", "question": "How do I configure DMA double buffering for an ADC?", "source": null, "keywords": [], "type": "unanswerable"}
+]

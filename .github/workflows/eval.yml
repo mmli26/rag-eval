@@ -1,0 +1,48 @@
+name: rag-eval
+on: [push, pull_request]
+
+jobs:
+  # Offline: unit tests + BM25/LSA/hybrid retrieval and extractive answers. No keys needed.
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - run: python eval.py --sweep          # exits non-zero below the gate thresholds
+      - uses: actions/upload-artifact@v4
+        with: { name: results-offline, path: results/ }
+
+  # Neural dense retrieval (all-MiniLM-L6-v2) compared against BM25/LSA.
+  dense:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11", cache: pip }
+      - run: pip install --extra-index-url https://download.pytorch.org/whl/cpu -r requirements-dense.txt
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: hf-minilm }
+      - run: python eval.py --retrievers bm25,lsa,dense,hybrid-lsa,hybrid-dense --chunking markdown
+               --gate markdown/hybrid-dense/extractive/baseline --out results-dense
+      - uses: actions/upload-artifact@v4
+        with: { name: results-dense, path: results-dense/ }
+
+  # LLM generation with two prompt variants; runs only if an API key secret is configured.
+  llm:
+    runs-on: ubuntu-latest
+    if: ${{ vars.RUN_LLM_EVAL == 'true' }}
+    env:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -r requirements-llm.txt
+      - run: python eval.py --retrievers hybrid-lsa --chunking markdown --generators extractive,openai,anthropic
+               --prompts baseline,concise --gate markdown/hybrid-lsa/openai/baseline --out results-llm
+      - uses: actions/upload-artifact@v4
+        with: { name: results-llm, path: results-llm/ }

@@ -1,0 +1,4 @@
+# Optional: LLM answer generation (set OPENAI_API_KEY and/or ANTHROPIC_API_KEY)
+-r requirements.txt
+openai>=1.40
+anthropic>=0.40

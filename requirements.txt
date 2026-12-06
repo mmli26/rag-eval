@@ -1,0 +1,3 @@
+# Core pipeline + offline evaluation (BM25, LSA, hybrid, extractive answers)
+numpy>=1.26
+pytest>=8.0

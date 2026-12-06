@@ -1,0 +1,3 @@
+# Optional: neural dense retrieval (downloads all-MiniLM-L6-v2 from Hugging Face on first use)
+-r requirements.txt
+sentence-transformers>=2.7
